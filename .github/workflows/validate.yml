@@ -9,7 +9,7 @@ jobs:
               uses: actions/checkout@v4
 
             - name: validate html files
-              run: test -f index.html
+              run: test -f .github/workflows/index.html
 
             - name: validate js files
-              run: test -f script.js
+              run: test -f .github/workflows/script.js
