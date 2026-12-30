@@ -14,5 +14,5 @@ jobs:
             - name: validate js files
               run: test -f .github/workflows/script.js
 
-             - name: validate js code
-               run: node check .github/workflows/script.js
+            - name: validate js code
+              run: node check .github/workflows/script.js
